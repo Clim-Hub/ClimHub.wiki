@@ -39,7 +39,7 @@ Erik is a senior researcher at the [institute for international climate research
 <img align="left" width="100" alt="Profile_Richard_round" src="https://github.com/user-attachments/assets/49938944-81c7-4b7e-bfa1-362af961da0e" />
 
 **Richard Davy** - *Developer*
-Richard is a senior researcher at the [Nansen Environmental and Remote Sensing Center](https://nersc.no/en/the-nansen-center/) in Bergen, Norway. With a solid background if atmospheric sciences and downscaling approaches, Richard augments `ClimHub`'s selection of climate data products to support access of and contributes important interpolation algorithms. He is also behind the downscaling magic in the `ClimHub` predecessor `KrigR`. 
+Richard is a senior researcher at the [Nansen Environmental and Remote Sensing Center](https://nersc.no/en/the-nansen-center/) in Bergen, Norway. With a solid background if atmospheric sciences and downscaling approaches, Richard augments `ClimHub`'s selection of climate data products to support access of and contributes important interpolation algorithms.
 
 <img align="left" width="100" alt="Profile_Patrick_round" src="https://github.com/user-attachments/assets/3184579c-6caa-4b4a-8d29-1087da193734" />
 
