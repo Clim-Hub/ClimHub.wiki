@@ -68,21 +68,20 @@ Lastly, there exists another group of functions that are usually not visible to 
 The description and example documentation of a function in `ClimHub` is a massive priority to us and we place great value on proper documentation and example provisioning for every function within `ClimHub` - no matter whether they are exported to the end-user or not.
 
 We recognise these blocks within a function description for `ClimHub`:
-- title: A concise but descriptive title for the function (this is not the same as the PREFIX_NAME we described above)
-- summary: A concise description of input and output as well as what the function does.
-- details: A description that is as precise as possible while remaining concise. Here you can make reference to published papers describing what the function does or papers/data sources where data is downloaded.
-- author: The name(s) of contributors to a function
-- examples: Self-contained `R` scripts that execute the function that is being described. If there are major differences in how the function behaves given different argument specification, please demonstrate this here. For examples that take long to execute, you can wrap them in a dontrun statement.
-- return: Object class in `R` descriptor (e.g., list, CFDataset, SpatRaster, etc.) followed by description of the contents.
+- `@title:` A concise but descriptive title for the function (this is not the same as the PREFIX_NAME we described above)
+- `@summary:` A concise description of input and output as well as what the function does.
+- `@details:` A description that is as precise as possible while remaining concise. Here you can make reference to published papers describing what the function does or papers/data sources where data is downloaded.
+- `@author:` The name(s) of contributors to a function
+- `@examples:` Self-contained `R` scripts that execute the function that is being described. If there are major differences in how the function behaves given different argument specification, please demonstrate this here. For examples that take long to execute, you can wrap them in a dontrun statement.
+- `@return:` Object class in `R` descriptor (e.g., list, CFDataset, SpatRaster, etc.) followed by description of the contents.
 
 
 ### Argument Naming & Documentation
+**------ Argument Naming ------**  
+Argument names must be written in camelCase. We are currently working on a master list that reports argument usage across functions in `ClimHub` to keep naming accessible and harmonised across the entire framework.
 
-Write in camelCase:  
--	Should they be sorted by importance for each function or alphabetically?
--	We should have a master list of arguments, and which functions use them to avoid arguments with different names that target the same information.
--	Argument/ Parameter description
-o	In order write:
-	Object class in R (Logical, Character, Numeric, etc.).
-	(Required/Optional).
-	Description of the argument itself and its impacts on the function if necessary
+**------ Argument Description ------**  
+Arguments (identified with the `@param` label in a function description) should be described in order as follows:
+- Object class in R (Logical, Character, Numeric, etc.).
+- (Required/Optional).
+- Description of the argument itself and its impacts on the function if necessary
