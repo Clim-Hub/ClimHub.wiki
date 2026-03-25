@@ -20,8 +20,12 @@ We organise our code and framework development through [Feature Branches](https:
 ## Semantic Versioning
 To streamline versioning of `ClimHub`, we have implemented automatic semantic versioning. When making commits to a feature branch, please make sure that your commit messages begin with a keyword for semantic versioning. These are as follows:
 
-- `fix:`
-- `feat:`
+- feat: feature related changes
+- fix: bug fixes
+- perf: performance related changes
+- BREAKING CHANGE: breaks the current version
+- docs: documentation
+- ci: CI pipeline related
 
 ## Documentation Guidelines
 
