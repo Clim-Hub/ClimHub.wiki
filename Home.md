@@ -55,4 +55,10 @@ Description of Patricks work. Definitely worthwhile mentioning [`ncdfCF`](https:
 Description of Taimurs work here. Probably worthwhile mentioning the work on real-time data streams and knowledge of spatio-temporally explicit data and processing workflows from [DeepTrees](https://deeptrees.de/).  
 <br><br>
 
+<img align="left" width="100" alt="Profile_Sam_round" src="https://github.com/user-attachments/assets/097ca173-88c1-4a62-ac07-2c041355a067" />
+
+**Sam Mason** - *Developer*  
+Description of Sams work here.
+<br><br>
+
 You too can join the team by [contributing to `ClimHub`](https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-ClimHub)
