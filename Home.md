@@ -12,7 +12,7 @@ Originally developed as a prototype at [CICERO](https://cicero.oslo.no/en), `Cli
 
 <img src="https://github.com/user-attachments/assets/d7f29c82-0a04-4288-ae97-5b7273c36fa1" style="width: 100%;" />
 
-*Figure 1: `ClimHub` Functionality Flowchart. `ClimHub` is oriented around four pillars of the data lifecycle with a selection of functions belonging to each pillar. Function naming follows conventions outlined in the [documentation conventions](https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-%60ClimHub%60#documentation-guidelines) for `ClimHub`. Note that this flowchart is non-exhaustive and focuses on some of the most important functions at this point in time.*
+*Figure 1: `ClimHub` Functionality Flowchart. `ClimHub` is oriented around four pillars of the data lifecycle with a selection of functions belonging to each pillar. Function naming follows conventions outlined in the [documentation conventions](https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-ClimHub#documentation-guidelines) for `ClimHub`. Note that this flowchart is non-exhaustive and focuses on some of the most important functions at this point in time.*
 
 ## Data Discovery
 In this pillar, you will find functionality that interacts with metadata we have curated for different climate data products. Functions belonging to this pillar give you insight into what data products `ClimHub` currently supports access of, their important characteristics such as spatial and temporal extent and resolution as well as what variables are contained therein and how to attribute these contents of each product.
@@ -28,3 +28,6 @@ This final pillar is a crucial one. Data you prepare, no matter how well handled
 
 
 # Who is behind `ClimHub`?
+
+
+https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-ClimHub
