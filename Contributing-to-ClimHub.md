@@ -1,7 +1,9 @@
-Firstly, great to know you are interested in contributing to this toolbox!
+Great to know you are interested in contributing to this data lifecycle framework. Of course, before you can get cracking, there are some important bits of groundwork that need to be covered to make sure your time and ours is used as efficiently as possible. No worries, though: we will be as brief as possible.
 
 # Development Requests
 Issues Templates
+
+## Bug Reports
 
 ## Feature Requests
 
@@ -15,8 +17,39 @@ Issues Templates
 
 ### Function Naming & Documentation
 
+All functions fall into one of four groups:
+
 <img alt="PackageWorkflow" src="https://github.com/user-attachments/assets/92ce9354-d63d-4744-9191-a42c85d1c6d5" style="width: 100%;" />
 
+Some of these groups (like “DATA PROCESSING”) contain additional subgroups of functions. To make the package easy to use and increase discoverability of functionality, we give each function a name as follows:
+PREFIX_FUNCTIONNAME
+Where:
+-	PREFIX = name of the function group this function belongs to. These are:
+o	DATA DISCOVERY … Meta
+o	DATA ACCESS … Access
+o	DATA PROCESSING:
+	Spatial Operations… Spatial
+	Temporal Operations… Temporal
+	Interpolation… Interpolate
+	Metric calculation… Metrics
+o	DATA DISSEMINATION … so far only visualization planned so no prefix needed
+-	_ = a separator.
+-	NAME = informative name for the function. Best to keep these to one word
+The first letter of the PREFIX and NAME words are to be capitalized.
+
+-	Function description
+o	Summary – be concise. Describe input and output as well as what the function does.
+o	Details – be as precise as possible while remaining concise. Where you can make reference to published papers describing what the function does or papers/data sources where data is downloaded.
+o	Return – Object class in R descriptor (e.g., list, SpatRaster, etc.) followed by description of the contents.
 
 
 ### Argument Naming & Documentation
+
+Write in camelCase:  
+-	Should they be sorted by importance for each function or alphabetically?
+-	We should have a master list of arguments, and which functions use them to avoid arguments with different names that target the same information.
+-	Argument/ Parameter description
+o	In order write:
+	Object class in R (Logical, Character, Numeric, etc.).
+	(Required/Optional).
+	Description of the argument itself and its impacts on the function if necessary
