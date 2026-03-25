@@ -4,11 +4,7 @@ Great to know you are interested in contributing to this data lifecycle framewor
 
 <img align="right" width="600" alt="Issue Templates" src="https://github.com/user-attachments/assets/1e1a20f0-d816-462a-a677-4ef5e425bc0a" />
 
-The easiest way of contributing to `ClimHub` is through getting in touch with us and making us aware of issues you are facing or features you would like to see implemented. Unless what you want to share with us is strictly confidential, please do so by [opening an issue](https://github.com/Clim-Hub/ClimHub/issues) on the `ClimHub` github repository. 
-
-<br>
-
-To this end, we have put together some issue templates which we hope will be self-explanatory:
+The easiest way of contributing to `ClimHub` is through getting in touch with us and making us aware of issues you are facing or features you would like to see implemented. Unless what you want to share with us is strictly confidential, please do so by [opening an issue](https://github.com/Clim-Hub/ClimHub/issues) on the `ClimHub` github repository. To this end, we have put together some issue templates which we hope will be self-explanatory:
 
 # Development Guidelines
 
