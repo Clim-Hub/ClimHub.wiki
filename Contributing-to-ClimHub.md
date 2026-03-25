@@ -12,3 +12,7 @@ Issues Templates
 ## Feature Branches
 
 ## Documentation Guidelines
+
+### Function Naming & Documentation
+
+### Argument Naming & Documentation
