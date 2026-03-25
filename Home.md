@@ -33,26 +33,23 @@ At present, the `ClimHub` team is made up of:
 
 <img align="left" width="100" alt="Profile_Erik_round" src="https://github.com/user-attachments/assets/6f65b740-ecd1-40c8-b2f1-2d39e13a847f" />
 
-**Erik Kusch**.  
-*Lead Developer*  
+**Erik Kusch** - *Lead Developer*  
 Erik is a senior researcher at the [institute for international climate research CICERO](https://cicero.oslo.no/en) in Oslo, Norway where he focuses on data science and analysis underpinning assessments of climate and nature risk. During his PhD in quantitative macroecology, Erik developed the [`KrigR` `R` package](https://github.com/ErikKusch/KrigR) - the spiritual predecessor of `ClimHub`. Building from this experience with lifecycle framework development and downstream analyses, Erik leads the developer team.
 
 <img align="left" width="100" alt="Profile_Richard_round" src="https://github.com/user-attachments/assets/49938944-81c7-4b7e-bfa1-362af961da0e" />
 
-**Richard Davy**.  
+**Richard Davy** - *Developer*
 Richard is a senior researcher at the [Nansen Environmental and Remote Sensing Center](https://nersc.no/en/the-nansen-center/) in Bergen, Norway. With a solid background if atmospheric sciences and downscaling approaches, Richard augments `ClimHub`'s selection of climate data products to support access of and contributes important interpolation algorithms. He is also behind the downscaling magic in the `ClimHub` predecessor `KrigR`. 
 
 <img align="left" width="100" alt="Profile_Patrick_round" src="https://github.com/user-attachments/assets/3184579c-6caa-4b4a-8d29-1087da193734" />
 
-**Patrick Van Laake**.  
-*Developer*
+**Patrick Van Laake** - *Developer*  
 Description of Patricks work. Definitely worthwhile mentioning [`ncdfCF`](https://github.com/R-CF/ncdfCF) here as well as [`CFtime`](https://github.com/R-CF/CFtime) which make up an important part of the backbone of `ClimHub`.  
 <br><br>
 
 <img align="left" width="100" alt="Profile_Taimur_round" src="https://github.com/user-attachments/assets/2e2f4070-c64f-4447-85ac-db218944c958" />
 
-**Taimur Khan**.  
-*Developer*
+**Taimur Khan** - *Developer*  
 Description of Taimurs work here. Probably worthwhile mentioning the work on real-time data streams and knowledge of spatio-temporally explicit data and processing workflows from [DeepTrees](https://deeptrees.de/).  
 <br><br>
 
