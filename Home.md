@@ -12,7 +12,7 @@ Originally developed as a prototype at [CICERO](https://cicero.oslo.no/en), `Cli
 
 `ClimHub` compartmentalises the lifecycle of climate (and other spatio-temporally explicit) data into four distinct *pillars* around which functionality are oriented:
 
-<img src="https://github.com/user-attachments/assets/d7f29c82-0a04-4288-ae97-5b7273c36fa1" style="width: 100%;" />
+<img alt="ClimHub_Flow_Functions" src="https://github.com/user-attachments/assets/db5aec63-3ed4-4e67-a9e6-74cdda4dbf6c" style="width: 100%;" />
 
 *Figure 1: `ClimHub` Functionality Flowchart. `ClimHub` is oriented around four pillars of the data lifecycle with a selection of functions belonging to each pillar. Function naming follows conventions outlined in the [documentation guidelines](https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-ClimHub#documentation-guidelines) for `ClimHub`. Note that this flowchart is non-exhaustive and focuses on some of the most important functions at this point in time.*
 
