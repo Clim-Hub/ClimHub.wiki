@@ -12,7 +12,7 @@ Originally developed as a prototype at [CICERO](https://cicero.oslo.no/en), `Cli
 
 <img src="https://github.com/user-attachments/assets/d7f29c82-0a04-4288-ae97-5b7273c36fa1" style="width: 100%;" />
 
-*Figure 1: `ClimHub` Functionality Flowchart. `ClimHub` is oriented around four pillars of the data lifecycle with a selection of functions belonging to each pillar. Function naming follows conventions outlined in the [documentation conventions](https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-ClimHub#documentation-guidelines) for `ClimHub`. Note that this flowchart is non-exhaustive and focuses on some of the most important functions at this point in time.*
+*Figure 1: `ClimHub` Functionality Flowchart. `ClimHub` is oriented around four pillars of the data lifecycle with a selection of functions belonging to each pillar. Function naming follows conventions outlined in the [documentation guidelines](https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-ClimHub#documentation-guidelines) for `ClimHub`. Note that this flowchart is non-exhaustive and focuses on some of the most important functions at this point in time.*
 
 ## Data Discovery
 In this pillar, you will find functionality that interacts with metadata we have curated for different climate data products. Functions belonging to this pillar give you insight into what data products `ClimHub` currently supports access of, their important characteristics such as spatial and temporal extent and resolution as well as what variables are contained therein and how to attribute these contents of each product.
@@ -29,5 +29,31 @@ This final pillar is a crucial one. Data you prepare, no matter how well handled
 
 # Who is behind `ClimHub`?
 
+At present, the `ClimHub` team is made up of:
 
-https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-ClimHub
+<img align="left" width="100" alt="Profile_Erik_round" src="https://github.com/user-attachments/assets/6f65b740-ecd1-40c8-b2f1-2d39e13a847f" />
+
+**Erik Kusch**.  
+*Lead Developer*  
+Erik is a senior researcher at the [institute for international climate research CICERO](https://cicero.oslo.no/en) in Oslo, Norway where he focuses on data science and analysis underpinning assessments of climate and nature risk. During his PhD in quantitative macroecology, Erik developed the [`KrigR` `R` package](https://github.com/ErikKusch/KrigR) - the spiritual predecessor of `ClimHub`. Building from this experience with lifecycle framework development and downstream analyses, Erik leads the developer team.
+
+<img align="left" width="100" alt="Profile_Richard_round" src="https://github.com/user-attachments/assets/49938944-81c7-4b7e-bfa1-362af961da0e" />
+
+**Richard Davy**.  
+Richard is a senior researcher at the [Nansen Environmental and Remote Sensing Center](https://nersc.no/en/the-nansen-center/) in Bergen, Norway. With a solid background if atmospheric sciences and downscaling approaches, Richard augments `ClimHub`'s selection of climate data products to support access of and contributes important interpolation algorithms. He is also behind the downscaling magic in the `ClimHub` predecessor `KrigR`. 
+
+<img align="left" width="100" alt="Profile_Patrick_round" src="https://github.com/user-attachments/assets/3184579c-6caa-4b4a-8d29-1087da193734" />
+
+**Patrick Van Laake**.  
+*Developer*
+Description of Patricks work. Definitely worthwhile mentioning [`ncdfCF`](https://github.com/R-CF/ncdfCF) here as well as [`CFtime`](https://github.com/R-CF/CFtime) which make up an important part of the backbone of `ClimHub`.  
+<br><br>
+
+<img align="left" width="100" alt="Profile_Taimur_round" src="https://github.com/user-attachments/assets/2e2f4070-c64f-4447-85ac-db218944c958" />
+
+**Taimur Khan**.  
+*Developer*
+Description of Taimurs work here. Probably worthwhile mentioning the work on real-time data streams and knowledge of spatio-temporally explicit data and processing workflows from [DeepTrees](https://deeptrees.de/).  
+<br><br>
+
+You too can join the team by [contributing to `ClimHub`](https://github.com/Clim-Hub/ClimHub/wiki/Contributing-to-ClimHub)
