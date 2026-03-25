@@ -43,16 +43,16 @@ Erik is a senior researcher at the [institute for international climate research
 **Richard Davy** - *Developer*  
 Richard is a senior researcher at the [Nansen Environmental and Remote Sensing Center](https://nersc.no/en/the-nansen-center/) in Bergen, Norway. With a solid background if atmospheric sciences and downscaling approaches, Richard augments `ClimHub`'s selection of climate data products to support access of and contributes important interpolation algorithms.
 
-<img align="left" width="100" alt="Profile_Patrick_round" src="https://github.com/user-attachments/assets/3184579c-6caa-4b4a-8d29-1087da193734" />
-
-**Patrick Van Laake** - *Developer*  
-Description of Patricks work. Definitely worthwhile mentioning [`ncdfCF`](https://github.com/R-CF/ncdfCF) here as well as [`CFtime`](https://github.com/R-CF/CFtime) which make up an important part of the backbone of `ClimHub`.  
-<br><br>
-
 <img align="left" width="100" alt="Profile_Taimur_round" src="https://github.com/user-attachments/assets/2e2f4070-c64f-4447-85ac-db218944c958" />
 
 **Taimur Khan** - *Developer*  
 Description of Taimurs work here. Probably worthwhile mentioning the work on real-time data streams and knowledge of spatio-temporally explicit data and processing workflows from [DeepTrees](https://deeptrees.de/).  
+<br><br>
+
+<img align="left" width="100" alt="Profile_Patrick_round" src="https://github.com/user-attachments/assets/3184579c-6caa-4b4a-8d29-1087da193734" />
+
+**Patrick Van Laake** - *Developer*  
+Description of Patricks work. Definitely worthwhile mentioning [`ncdfCF`](https://github.com/R-CF/ncdfCF) here as well as [`CFtime`](https://github.com/R-CF/CFtime) which make up an important part of the backbone of `ClimHub`.  
 <br><br>
 
 <img align="left" width="100" alt="Profile_Sam_round" src="https://github.com/user-attachments/assets/097ca173-88c1-4a62-ac07-2c041355a067" />
