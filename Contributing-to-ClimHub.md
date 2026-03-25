@@ -12,7 +12,16 @@ To this end, we have put together some issue templates which we hope will be sel
 
 # Development Guidelines
 
+If you are ready to get properly stuck in with jumping onto the development team for `ClimHub`, we'd be delighted to have you! To help you join us as easily as possible and hit the ground running making contributions to `ClimHub` let's go over some development routines and style choices we have agreed on for `ClimHub`.
+
 ## Feature Branches
+We organise our code and framework development through [Feature Branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches) that are usually linked to specific [issues](https://github.com/Clim-Hub/ClimHub/issues). Conclusively, when preparing code contributions to `ClimHub`, please open a corresponding issue where you describe the feature or fix you are contributing, create a branch linked to this issue, stash your edits to code or new code in this branch and subsequently open a pull-request to the `master` branch to have your contributions make their way to the main version of `ClimHub`.
+
+## Semantic Versioning
+To streamline versioning of `ClimHub`, we have implemented automatic semantic versioning. When making commits to a feature branch, please make sure that your commit messages begin with a keyword for semantic versioning. These are as follows:
+
+- `fix:`
+- `feat:`
 
 ## Documentation Guidelines
 
