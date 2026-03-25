@@ -34,7 +34,7 @@ At present, the `ClimHub` team is made up of:
 <img align="left" width="100" alt="Profile_Erik_round" src="https://github.com/user-attachments/assets/6f65b740-ecd1-40c8-b2f1-2d39e13a847f" />
 
 **Erik Kusch** - *Lead Developer*  
-Erik is a senior researcher at the [institute for international climate research CICERO](https://cicero.oslo.no/en) in Oslo, Norway where he focuses on data science and analysis underpinning assessments of climate and nature risk. During his PhD in quantitative macroecology, Erik developed the [`KrigR` `R` package](https://github.com/ErikKusch/KrigR) - the spiritual predecessor of `ClimHub`. Building from this experience with lifecycle framework development and downstream analyses, Erik leads the developer team.
+Erik is a senior researcher at the [institute for international climate research CICERO](https://cicero.oslo.no/en) in Oslo, Norway where he focuses on data science and analysis of climate and nature risk. During his PhD in quantitative macroecology, Erik developed the [`KrigR` `R` package](https://github.com/ErikKusch/KrigR) - the spiritual predecessor of `ClimHub`. Building from this experience with lifecycle framework development and downstream analyses, Erik leads the developer team.
 
 <img align="left" width="100" alt="Profile_Richard_round" src="https://github.com/user-attachments/assets/49938944-81c7-4b7e-bfa1-362af961da0e" />
 
