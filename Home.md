@@ -2,6 +2,8 @@ Here, you will get an overview of all the most important matters related to `Cli
 
 # What is `ClimHub`?
 
+<img align="right" width="200" alt="GitHubLogo" src="https://github.com/user-attachments/assets/19401d91-cb86-446d-a0da-27d2302161ff" />
+
 `ClimHub` is a scalable, open-source infrastructure for managing climate data access and processing pipelines to streamline spatio-temporal data workflows in alignment with [FAIR principles](https://www.go-fair.org/fair-principles/). It provides a standardised framework as an `R` package, with planned cross-language support—for discovering, accessing, harmonising, processing, and analysing climate data in a reproducible and efficient way.
 
 Originally developed as a prototype at [CICERO](https://cicero.oslo.no/en), `ClimHub` has evolved into a shared research infrastructure that underpins multiple projects across research disciplines. It is designed to reduce duplication of effort, improve data consistency, and enable collaboration across teams by offering a common toolbox and workflow paradigm. Beyond software, `ClimHub` represents an institutional shift toward reproducible science, open development practices, and integrated data engineering within climate research.
