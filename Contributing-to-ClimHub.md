@@ -85,3 +85,5 @@ Arguments (identified with the `@param` label in a function description) should 
 - Object class in R (Logical, Character, Numeric, etc.).
 - (Required/Optional).
 - Description of the argument itself and its impacts on the function if necessary
+
+Please familiarise yourself with the argument names already in use across `ClimHub` [here](https://github.com/Clim-Hub/ClimHub/blob/master/.github/ArgumentUsage.xlsx).
