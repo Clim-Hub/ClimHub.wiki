@@ -46,7 +46,7 @@ Richard is a senior researcher at the [Nansen Environmental and Remote Sensing C
 <img align="left" width="100" alt="Profile_Taimur_round" src="https://github.com/user-attachments/assets/2e2f4070-c64f-4447-85ac-db218944c958" />
 
 **Taimur Khan** - *Developer*  
-Taimur is a Data Scientist in the Vegetation and Macroecology working group at the [Helmholtz Centre for Environmental Research - UFZ](https://www.ufz.de/index.php?en=49404) in Germany. He has a background in Software Engineering, Earth System Data Science and Remote Sensing. Previously, Taimur has developed several Open Source Software libraries in projects like [Deeptrees](https://deeptrees.de), [Biodiversity Digital Twin](https://biodt.eu), [Biodiversity Meets Data](https://bmd-rpoject.eu).
+Taimur is a Data Scientist in the Vegetation and Macroecology working group at the [Helmholtz Centre for Environmental Research - UFZ](https://www.ufz.de/index.php?en=49404) in Germany. He has a background in Software Engineering, Earth System Data Science and Remote Sensing. Previously, Taimur has developed several Open Source Software libraries in projects like [Deeptrees](https://deeptrees.de), [Biodiversity Digital Twin](https://biodt.eu), [Biodiversity Meets Data](https://bmd-rpoject.eu). In ClimHub, Taimur contributes to the dev ops, data validation and real-time data streaming features.
 <br><br>
 
 <img align="left" width="100" alt="Profile_Patrick_round" src="https://github.com/user-attachments/assets/3184579c-6caa-4b4a-8d29-1087da193734" />
